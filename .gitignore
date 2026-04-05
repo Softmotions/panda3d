@@ -1,4 +1,6 @@
 # makepanda directories
+/panda3d.spec
+compile_commands.json
 /built*/
 /thirdparty/
 /targetroot/
